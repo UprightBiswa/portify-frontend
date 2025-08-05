@@ -5,7 +5,7 @@ import { FolderOpen, Star, GraduationCap, MessageSquare, Eye, TrendingUp } from 
 
 export default function DashboardPage() {
   const stats = [
-    { label: 'Total Projects', value: '12', icon: FolderOpen, color: 'bg-blue-500' },
+    { label: 'Total Projects', value: '3', icon: FolderOpen, color: 'bg-blue-500' },
     { label: 'Skills Listed', value: '18', icon: Star, color: 'bg-green-500' },
     { label: 'Education Records', value: '5', icon: GraduationCap, color: 'bg-indigo-500' },
     { label: 'Testimonials', value: '8', icon: MessageSquare, color: 'bg-purple-500' },
